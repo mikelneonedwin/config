@@ -305,7 +305,7 @@ setup_agents_md() {
 }
 
 setup_configs() {
-  echo "Linking tool configs (Antigravity, OpenCode, Zed)..."
+  echo "Linking tool configs (Antigravity, OpenCode, Zed, Codex, Copilot, Kiro)..."
 
   # Antigravity MCP configuration
   link_path "$REPO_DIR/gemini/config/mcp_config.json" "$HOME/.gemini/config/mcp_config.json"
@@ -318,6 +318,15 @@ setup_configs() {
   link_path "$REPO_DIR/zed/keymap.json" "$HOME/.config/zed/keymap.json"
   link_path "$REPO_DIR/zed/snippets" "$HOME/.config/zed/snippets"
   link_path "$REPO_DIR/zed/themes" "$HOME/.config/zed/themes"
+
+  # Codex MCP configuration
+  link_path "$REPO_DIR/codex/config.toml" "$HOME/.codex/config.toml"
+
+  # Copilot CLI MCP configuration
+  link_path "$REPO_DIR/copilot/mcp-config.json" "$HOME/.copilot/mcp-config.json"
+
+  # Kiro MCP configuration
+  link_path "$REPO_DIR/kiro/settings/mcp.json" "$HOME/.kiro/settings/mcp.json"
 }
 
 install_skills() {
@@ -1200,6 +1209,7 @@ WORKSPACE_REPOS=(
     "mikelneonedwin/modools-admin|$WORKSPACE/modools/admin"
     "mikelneonedwin/mikelneonedwin|$WORKSPACE/mikelneonedwin"
     "mikelneonedwin/skills|$WORKSPACE/skills"
+    "appliftlabs/skills|$WORKSPACE/applift/applift-skills"
     "mikelneonedwin/re5|$WORKSPACE/re5"
 )
 

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "helium-browser": {
+      "tools": [
+        "*"
+      ],
+      "type": "local",
+      "command": "bunx",
+      "args": [
+        "-y",
+        "helium-devtools-mcp@1.1.1-helium.1",
+        "--browserUrl",
+        "http://127.0.0.1:9333"
+      ]
+    }
+  }
+}

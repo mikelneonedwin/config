@@ -66,7 +66,7 @@
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "theme": {
-    "mode": "dark",
+    "mode": "system",
     "light": "One Light",
     "dark": "My Theme",
   },
@@ -93,5 +93,18 @@
     //   "type": "custom",
     //   "command": "/home/winner/Downloads/agy-acp-linux-x64",
     // },
+  },
+  "context_servers": {
+    "helium-browser": {
+      "source": "custom",
+      "command": "bunx",
+      "args": [
+        "-y",
+        "helium-devtools-mcp@1.1.1-helium.1",
+        "--browserUrl",
+        "http://127.0.0.1:9333",
+      ],
+      "env": {},
+    },
   },
 }

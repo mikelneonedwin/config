@@ -1,0 +1,11 @@
+[marketplaces.37signals]
+source_type = "git"
+source = "https://github.com/basecamp/claude-plugins.git"
+
+[mcp_servers.helium-browser]
+command = "bunx"
+args = ["-y", "helium-devtools-mcp@1.1.1-helium.1", "--browserUrl", "http://127.0.0.1:9333"]
+startup_timeout_sec = 30
+
+[tui]
+screen_reader_detection_done = true
