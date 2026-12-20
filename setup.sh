@@ -1207,7 +1207,7 @@ WORKSPACE_REPOS=(
     "appliftlabs/modools-mcp|$WORKSPACE/modools/mcp"
     "yusuf-ishaku/manualbook|$WORKSPACE/modools/manualbook"
     "mikelneonedwin/modools-admin|$WORKSPACE/modools/admin"
-    "mikelneonedwin/mikelneonedwin|$WORKSPACE/mikelneonedwin"
+    "mikelneonedwin/config|$WORKSPACE/mikelneonedwin"
     "mikelneonedwin/skills|$WORKSPACE/skills"
     "appliftlabs/skills|$WORKSPACE/applift/applift-skills"
     "mikelneonedwin/re5|$WORKSPACE/re5"
