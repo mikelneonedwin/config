@@ -1207,7 +1207,7 @@ WORKSPACE_REPOS=(
     "appliftlabs/modools-mcp|$WORKSPACE/modools/mcp"
     "yusuf-ishaku/manualbook|$WORKSPACE/modools/manualbook"
     "mikelneonedwin/modools-admin|$WORKSPACE/modools/admin"
-    "mikelneonedwin/config|$WORKSPACE/mikelneonedwin"
+    "mikelneonedwin/config|$WORKSPACE/config"
     "mikelneonedwin/skills|$WORKSPACE/skills"
     "appliftlabs/skills|$WORKSPACE/applift/applift-skills"
     "mikelneonedwin/re5|$WORKSPACE/re5"
@@ -1220,7 +1220,7 @@ BUN_PROJECT_DIRS=(
     "$WORKSPACE/modools/mcp"
     "$WORKSPACE/modools/manualbook"
     "$WORKSPACE/modools/admin"
-    "$WORKSPACE/mikelneonedwin"
+    "$WORKSPACE/config"
     "$WORKSPACE/re5"
 )
 
