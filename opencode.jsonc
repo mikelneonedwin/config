@@ -7,8 +7,12 @@
       "url": "https://mcp.notion.com/mcp",
       "type": "remote"
     },
-    "modools": {
-      "url": "https://mcp.modools.app/mcp",
+    "prod-modools": {
+      "url": "https://mcp.modools.app/mcp?env=production",
+      "type": "remote"
+    },
+    "staging-modools": {
+      "url": "https://mcp.modools.app/staging/mcp",
       "type": "remote"
     },
     "helium-browser": {
